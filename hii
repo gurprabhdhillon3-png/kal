@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>kol</title>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend>registration form</legend>
+                <label>Name:</label>
+                <input type="text" name=""><br>
+                <label>Email:</label>
+                <input type="text" name=""><br>
+                <label> Contact Number:</label>
+                <input type="password" name=""><br>
+                <label>Gender</label>
+                female<input type="radio" name="">
+                male<input type="radio" name="">
+                <br>
+                <label>Favourite city</label>
+                delhi<input type="checkbox" name="">
+                mumbai<input type="checkbox" name="">
+            </fieldset>
+        </form>
+    </body>
+    </html>
